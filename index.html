@@ -292,7 +292,7 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
 .pc.loc .sale{color:#ffd966}
 .pc small{font-size:.5em;font-weight:700;margin-left:2px;letter-spacing:0}
 .pc .reg small{font-size:.85em;font-weight:500}
-.price.ended .ph .eb{display:none}
+
 .price.ended .pc .sale{display:none}
 .price.ended .pc .reg{font-size:clamp(22px,3.4vw,38px);font-weight:900;color:var(--gold);text-decoration:none;line-height:1.1}
 .price .chips{list-style:none;margin:clamp(14px,2.2vw,22px) 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
@@ -424,15 +424,15 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
       <div><b>일시</b><span>상시 운영</span></div>
       <div><b>장소</b><span>제주 서귀포시 성산읍 수산리 225번지</span></div>
     </div>
-    <div class="price fade" id="price">
+    <div class="price fade ended" id="price">
       <div class="ph">
         <div><p class="pe">TICKET</p><h3>체험 요금</h3></div>
-        <div class="eb"><span class="ebt">EARLY BIRD <b>30% OFF</b></span><span class="ebd">11월 30일까지 <em id="ebDday"></em></span></div>
+        <div class="eb"><span class="ebt">단체(9인 이상) <b>10% 추가할인</b></span></div>
       </div>
       <div class="pt">
         <div class="pr pth"><div class="pl">1인</div><div class="pc">일반</div><div class="pc loc">도민</div></div>
-<div class="pr"><div class="pl">성인</div><div class="pc "><span class="reg">25,000<small>원</small></span><span class="sale">17,500<small>원</small></span></div><div class="pc loc"><span class="reg">20,000<small>원</small></span><span class="sale">14,000<small>원</small></span></div></div>
-<div class="pr"><div class="pl">아동·청소년</div><div class="pc "><span class="reg">20,000<small>원</small></span><span class="sale">14,000<small>원</small></span></div><div class="pc loc"><span class="reg">16,000<small>원</small></span><span class="sale">11,200<small>원</small></span></div></div>
+<div class="pr"><div class="pl">성인</div><div class="pc "><span class="reg">25,000<small>원</small></span></div><div class="pc loc"><span class="reg">20,000<small>원</small></span></div></div>
+<div class="pr"><div class="pl">아동·청소년</div><div class="pc "><span class="reg">20,000<small>원</small></span></div><div class="pc loc"><span class="reg">16,000<small>원</small></span></div></div>
       </div>
       <ul class="chips"><li>약 45분</li><li>8세 이상 체험</li><li>타임당 4명</li><li>현장 결제</li></ul>
       <div class="pn">
@@ -451,7 +451,6 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
       <p>제주특별자치도 서귀포시 성산읍 수산리 225에 있습니다. 제주 동부 주요 명소와 가까워 여행 코스에 넣기 좋습니다.</p>
       <ul>
         <li><span>제주국제공항</span>차로 약 1시간 (약 43km)</li>
-        <li><span>빛의벙커</span>차로 약 5분 (약 2.5km)</li>
         <li><span>섭지코지</span>차로 약 10분 (약 7km)</li>
         <li><span>성산일출봉</span>차로 약 10분 (약 7km)</li>
         <li><span>하도해수욕장</span>차로 약 15분 (약 9km)</li>
@@ -546,6 +545,6 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 <script>(function(){var ns=document.querySelectorAll('#voice .num'),done=false;function run(){if(done)return;done=true;ns.forEach(function(n){var to=parseFloat(n.dataset.to),d=+n.dataset.dec,suf=n.dataset.suf,t0=null;function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1500),e=1-Math.pow(1-k,3);n.textContent=(to*e).toFixed(d)+suf;if(k<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}
 ns.forEach(function(n){n.textContent=(0).toFixed(+n.dataset.dec)+n.dataset.suf});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.classList.contains('vc'))run();io.unobserve(e.target)}})},{threshold:.2});document.querySelectorAll('#voice .fade').forEach(function(n){io.observe(n)})})();</script>
-<script>(function(){var d=document.getElementById('ebDday'),p=document.getElementById('price');if(!d||!p)return;var end=new Date('2026-11-30T23:59:59+09:00').getTime(),now=Date.now();if(now>end){p.classList.add('ended');return}var k=Math.ceil((end-now)/864e5);d.textContent=k<=1?'오늘 마감':'D-'+(k-1)})();</script>
+
 </body>
 </html>
