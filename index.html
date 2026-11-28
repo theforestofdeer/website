@@ -94,6 +94,19 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
 .ghost{border:1px solid #ffffff88;color:var(--fg);padding:12px 22px;border-radius:999px;text-decoration:none;font-size:15px;background:#0b1a2e80}
 .note{font-size:12px;color:var(--fg2);opacity:.8;margin-top:20px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.site-footer{background:#081423;border-top:1px solid #ffffff14;color:#e8f1f5a6;font-size:12.5px;line-height:1.8;padding:40px clamp(16px,4vw,48px) calc(36px + env(safe-area-inset-bottom,0px))}
+.site-footer .in{max-width:1080px;margin:0 auto}
+.site-footer .brand{color:#fff;font-weight:900;font-size:14px;margin:0 0 12px}
+.site-footer .brand small{color:var(--gold);font-weight:500;margin-left:6px}
+.site-footer p{margin:0}
+.site-footer .sep{opacity:.35;margin:0 8px}
+.site-footer a{color:#e8f1f5cc;text-decoration:none}
+.site-footer a:hover{color:var(--gold)}
+.site-footer .links{margin:14px 0 10px}
+.site-footer .links a{font-weight:700;color:#fff}
+.site-footer .copy{color:#e8f1f566;margin-top:6px}
+@media(max-width:640px){.site-footer .sep{display:none}.site-footer .it{display:block}}
 </style>
 <style>
 /* photoreal overrides */
@@ -422,7 +435,7 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
       <div class="pn">
         <p>도민 요금은 현장에서 신분증으로 확인해요</p>
         <p class="hl">8세 미만 자녀는 홀에서 무료 콘텐츠를 즐길 수 있어요</p>
-        <p>운영 10:00–19:00 · 매주 월요일 휴무</p>
+        <p>운영 10:00–19:00 · 매주 화요일 휴무</p>
       </div>
     </div>
     <div class="cta fade">
@@ -445,6 +458,16 @@ h2{font-size:clamp(28px,5vw,52px);line-height:1.25;margin:0 0 20px;font-weight:9
     </div>
   </div>
 </section>
+
+<footer class="site-footer">
+  <div class="in">
+    <p class="brand">The Call of Deer<small>백록의 숲</small></p>
+    <p><span class="it">상호 주식회사 쇼콘</span><span class="sep">|</span><span class="it">대표 최환석</span><span class="sep">|</span><span class="it">사업자등록번호 722-88-02770</span><span class="sep">|</span><span class="it">통신판매업 신고번호 제 2026-제주성산-0045호</span></p>
+    <p><span class="it">주소 제주특별자치도 서귀포시 성산읍 수산리 225</span><span class="sep">|</span><span class="it">대표전화 <a href="tel:07045487978">070-4548-7978</a></span><span class="sep">|</span><span class="it">이메일 <a href="mailto:showkonofficial@gmail.com">showkonofficial@gmail.com</a></span></p>
+    <p class="links"><a href="privacy.html">개인정보처리방침</a></p>
+    <p class="copy">© 2026 SHOWKON Inc. All rights reserved.</p>
+  </div>
+</footer>
 
 <script>
 (function(){
